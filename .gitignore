@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+backend/venv/
+__pycache__/
+*.pyc
+
+# Environment / secrets
+.env
+.env.local
+.env.production
+backend/.env
+
+# Databases (local)
+*.db
+*.sqlite3
+
+# Next.js build output
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Vercel
+.vercel/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+alembic
+playwright
+openai
+google-generativeai
+python-dotenv
+requests
+python-multipart
+beautifulsoup4
